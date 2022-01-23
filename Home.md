@@ -1,3 +1,4 @@
 Welcome to the HomeIoT wiki!
 
-- [Metricbeat]()
+- [Metricbeat](https://github.com/qoopen0815/HomeIoT/wiki/Metricbeat-Tips)
+- [Elasticsearch](https://github.com/qoopen0815/HomeIoT/wiki/Elasticsearch-Tips)
