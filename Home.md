@@ -4,3 +4,5 @@ Welcome to the HomeIoT wiki!
 - [Elasticsearch](https://github.com/qoopen0815/HomeIoT/wiki/Elasticsearch-Tips)
 - [Grafana](https://github.com/qoopen0815/HomeIoT/wiki/Grafana-Tips)
 - [Jetson TX1](https://github.com/qoopen0815/HomeIoT/wiki/Jetson-Tips)
+
+- [Other Tips]()
