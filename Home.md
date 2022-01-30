@@ -5,4 +5,4 @@ Welcome to the HomeIoT wiki!
 - [Grafana](https://github.com/qoopen0815/HomeIoT/wiki/Grafana-Tips)
 - [Jetson TX1](https://github.com/qoopen0815/HomeIoT/wiki/Jetson-Tips)
 
-- [Other Tips]()
+- [Other Tips](https://github.com/qoopen0815/HomeIoT/wiki/Other-Tips)
